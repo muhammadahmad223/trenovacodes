@@ -1,0 +1,688 @@
+/* ==========================================================================
+   TRENOVA CODES - theme.css (loaded last)
+   Brand: royal blue (#1e53aa) + silver (#bcbfc6), taken from the logo.
+   Works in both light and dark mode. Replaces the old 3D look with flat,
+   clean layered cards.
+   ========================================================================== */
+
+:root {
+  --brand: #1e53aa;
+  --brand-2: #3b82f6;
+  --silver: #bcbfc6;
+  --bg1: #f3f6fc;
+  --bg-grad: linear-gradient(180deg, #f7faff, #eef3fb 60%, #f6f8fc);
+  --glass: rgba(255, 255, 255, .78);
+  --glass-b: rgba(30, 83, 170, .12);
+  --shadow: 0 14px 40px rgba(20, 50, 110, .12);
+  --card-radius: 18px;
+}
+
+[data-theme=dark] {
+  --brand: #4f8cff;
+  --bg1: #060b18;
+  --bg-grad: linear-gradient(180deg, #060b18, #0a1430 60%, #08101f);
+  --glass: rgba(18, 30, 62, .62);
+  --glass-b: rgba(125, 176, 255, .16);
+  --shadow: 0 14px 40px rgba(0, 0, 0, .55);
+}
+
+/* ---------- global polish ---------- */
+.glass { border-radius: var(--card-radius); }
+
+.btn-glow {
+  background: linear-gradient(135deg, var(--brand), var(--brand-2));
+  border: 0;
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(30, 83, 170, .35);
+}
+
+.btn-ghost {
+  border: 1.5px solid var(--glass-b);
+  color: var(--ink);
+  background: var(--glass);
+}
+
+.kick::before {
+  content: "";
+  display: inline-block;
+  width: 26px;
+  height: 2px;
+  margin-right: 10px;
+  vertical-align: middle;
+  background: linear-gradient(90deg, var(--silver), var(--brand-2));
+}
+
+/* ---------- logo / brand ---------- */
+.brand img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(20, 50, 110, .35));
+}
+
+.brand span {
+  font-weight: 800;
+  letter-spacing: .06em;
+  font-size: 1.12rem;
+  color: var(--silver);
+}
+
+[data-theme=light] .brand span { color: #8d93a1; }
+.brand b { color: var(--brand); margin-left: 4px; }
+
+#preload .pl span { letter-spacing: .08em; }
+
+/* ---------- theme toggle ---------- */
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-weight: 700;
+  font-size: .82rem;
+}
+
+/* ---------- hero: original 3D animation kept (styles live in style.css) ---------- */
+.hero-section {
+  background:
+    radial-gradient(60% 50% at 85% 10%, rgba(59, 130, 246, .20), transparent 70%),
+    radial-gradient(45% 45% at 5% 90%, rgba(188, 191, 198, .22), transparent 70%);
+}
+
+.panel-receipt .panel {
+  background: #fff;
+  color: #0b1b3a;
+  border-top: 4px solid var(--brand-2);
+}
+
+[data-theme=dark] .panel-receipt .panel { background: #e9efff; }
+
+/* ---------- service cards: no 3D tilt ---------- */
+.service-card {
+  transform: none !important;
+  border-radius: 20px;
+  transition: box-shadow .3s, border-color .3s;
+}
+
+.service-card:hover {
+  box-shadow: 0 22px 50px rgba(30, 83, 170, .22);
+  border-color: var(--brand-2);
+}
+
+/* ---------- BLOG: proper image size ---------- */
+.blog-card { border-radius: 20px; overflow: hidden; }
+
+.blog-thumb {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: linear-gradient(135deg, #dbe6fb, #f1f4fa);
+}
+
+[data-theme=dark] .blog-thumb { background: linear-gradient(135deg, #0d1a3a, #14224a); }
+
+.blog-thumb img,
+.blog-card > img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform .6s ease;
+}
+
+.blog-card:hover .blog-thumb img { transform: scale(1.06); }
+
+.blog-thumb .badge-cat {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  z-index: 2;
+  backdrop-filter: blur(8px);
+}
+
+.article-img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 20px;
+  margin-bottom: 28px;
+}
+
+/* ---------- POS demo: modern app window ---------- */
+.pos-demo {
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 30px 70px rgba(20, 50, 110, .22);
+  border: 1px solid var(--glass-b);
+}
+
+.pos-demo::before {
+  content: "TRENOVA POS  \00B7  Demo Cafe";
+  display: block;
+  padding: 12px 20px;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  color: #fff;
+  background: linear-gradient(90deg, #12306b, var(--brand));
+}
+
+.pos-cats button {
+  border-radius: 999px;
+  padding: 7px 18px;
+  font-weight: 700;
+  border: 1px solid var(--glass-b);
+  background: var(--glass);
+  color: var(--ink);
+}
+
+.pos-cats button.on {
+  background: linear-gradient(135deg, var(--brand), var(--brand-2));
+  color: #fff;
+  border-color: transparent;
+}
+
+.pos-grid {
+  gap: 14px;
+}
+
+.pos-item {
+  border-radius: 16px;
+  background: var(--glass);
+  border: 1px solid var(--glass-b);
+  box-shadow: 0 4px 14px rgba(20, 50, 110, .07);
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+
+.pos-item:hover {
+  transform: translateY(-3px);
+  border-color: var(--brand-2);
+  box-shadow: 0 12px 26px rgba(30, 83, 170, .2);
+}
+
+.pos-mono {
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--brand), var(--brand-2));
+  color: #fff;
+}
+
+.pos-cart { background: rgba(30, 83, 170, .05); }
+[data-theme=dark] .pos-cart { background: rgba(125, 176, 255, .06); }
+
+.pos-total b { color: var(--brand); }
+
+.pos-stats > div {
+  border-radius: 14px;
+  background: var(--glass);
+}
+
+/* ---------- footer ---------- */
+.site-footer .brand span { color: var(--silver); }
+.giant { letter-spacing: .04em; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 991px) {
+  .brand img { width: 38px; height: 38px; }
+  .brand span { font-size: 1rem; }
+}
+
+@media (max-width: 575px) {
+  .brand span { letter-spacing: .03em; font-size: .92rem; }
+  .pos-demo::before { padding: 10px 14px; }
+}
+
+/* ---------- blog search + filters ---------- */
+.blog-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  padding: 16px 18px;
+}
+
+.blog-tools .form-input { max-width: 280px; }
+
+.blog-cats { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.blog-cats button {
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: .85rem;
+  font-weight: 700;
+  border: 1px solid var(--glass-b);
+  background: transparent;
+  color: var(--ink);
+}
+
+.blog-cats button.on {
+  background: linear-gradient(135deg, var(--brand), var(--brand-2));
+  color: #fff;
+  border-color: transparent;
+}
+
+#preload .pl img { display: block; margin: 0 auto 10px; }
+
+/* ==========================================================================
+   READABILITY - stronger text contrast in light and dark mode
+   ========================================================================== */
+:root {
+  --ink: #0a1630;
+  --muted: #38475f;
+  --ac: #1a4a9c;
+  --glass: rgba(255, 255, 255, .88);
+  --glass-b: rgba(30, 83, 170, .16);
+}
+
+[data-theme=dark] {
+  --ink: #f4f7ff;
+  --muted: #c3cfe6;
+  --ac: #8ab8ff;
+  --glass: rgba(20, 34, 70, .78);
+  --glass-b: rgba(138, 184, 255, .22);
+}
+
+body { font-size: 1rem; line-height: 1.7; }
+
+[data-theme=light] .brand span { color: #5d6678; }
+[data-theme=light] .kick { color: #1a4a9c; }
+
+.site-header .nav-link { font-size: .95rem; }
+.site-header .nav-link.active { color: var(--ac); font-weight: 800; }
+
+.badge-cat { color: var(--ac); font-weight: 700; }
+.form-input::placeholder { color: var(--muted); opacity: .7; }
+
+/* ==========================================================================
+   MOBILE / TABLET SPACING - no big empty gaps under the navbar or between
+   sections
+   ========================================================================== */
+@media (max-width: 991px) {
+  section { padding: 56px 0; }
+
+  .hero-section { padding: 96px 0 40px; }
+  .page-hero { padding: 96px 0 24px; }
+  .page-hero .glass { padding: 26px 22px; }
+  .cta-section { padding: 40px 0; }
+  .stats-band { margin-top: 0; }
+  .leadership-section { padding: 90px 0 50px; }
+
+  .text-center.mb-5,
+  .mb-5 { margin-bottom: 1.75rem !important; }
+}
+
+@media (max-width: 575px) {
+  section { padding: 44px 0; }
+
+  .hero-section { padding: 88px 0 28px; }
+  .page-hero { padding: 88px 0 18px; }
+  .hero-section .kick {
+    font-size: .68rem;
+    letter-spacing: .12em;
+    padding: 6px 14px;
+  }
+  .kick::before { width: 16px; margin-right: 8px; }
+  .hero-title { font-size: clamp(2.1rem, 9.5vw, 2.6rem); }
+  .sec-title { font-size: clamp(1.6rem, 7vw, 2rem); }
+  .site-footer { padding-top: 44px; }
+}
+
+/* ==========================================================================
+   HERO - moved up so both buttons are visible without scrolling
+   ========================================================================== */
+.hero-section {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 96px 0 36px;
+}
+
+.hero-title { font-size: clamp(2.3rem, 4.3vw, 4rem); line-height: 1.08; }
+.hero-title .ln { white-space: nowrap; }
+.hero-section .rotator { margin-top: 1rem !important; }
+.hero-section p.mb-4 { margin-bottom: 1.4rem !important; }
+.stage { height: 500px; }
+
+@media (max-height: 820px) and (min-width: 992px) {
+  .hero-section { padding-top: 84px; }
+  .hero-title { font-size: clamp(2.1rem, 3.8vw, 3.3rem); }
+  .stage { height: 440px; }
+}
+
+/* ==========================================================================
+   MOBILE - keep the same 3D stage (premium.css turned it into a flat list)
+   ========================================================================== */
+@media (max-width: 991px) {
+  .hero-section { min-height: auto; padding: 92px 0 36px; }
+  .hero-title { font-size: clamp(2rem, 9vw, 2.9rem); }
+  .stage { height: 400px !important; perspective: 900px !important; margin-top: 18px !important; }
+  .scene {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    transform-style: preserve-3d !important;
+  }
+  .depth-layer { position: absolute !important; min-height: 0 !important; transform-style: preserve-3d !important; }
+  .panel-pos { left: 0 !important; top: 90px !important; width: 62% !important; height: 240px !important; }
+  .panel-erp { right: 0 !important; top: 0 !important; width: 54% !important; height: 165px !important; }
+  .panel-receipt { right: 0 !important; bottom: 0 !important; width: 52% !important; height: 195px !important; }
+  .panel { padding: 12px 14px; font-size: .78rem; animation: floaty 6s ease-in-out infinite alternate; }
+  .panel .line-item { padding: 5px 0; font-size: .76rem; }
+  .panel-total .total-amount { font-size: 1.5rem; }
+}
+
+@media (max-width: 575px) {
+  .stage { height: 360px !important; }
+  .panel-pos { top: 80px !important; height: 215px !important; }
+  .panel-erp { height: 150px !important; }
+  .panel-receipt { height: 175px !important; }
+}
+
+/* ==========================================================================
+   FOOTER - big brand word always fits the screen on every page
+   ========================================================================== */
+.giant {
+  font-size: clamp(1.9rem, 8.2vw, 8rem);
+  max-width: 100%;
+  padding: 0 4px;
+  overflow: hidden;
+  text-overflow: clip;
+  letter-spacing: .02em;
+}
+
+@media (max-width: 575px) {
+  .giant { font-size: 8.4vw; -webkit-text-stroke: .6px var(--line); }
+}
+
+/* ==========================================================================
+   LIGHT MODE - decent but premium: soft ivory-blue base, crisp white cards,
+   navy headings, subtle blue depth
+   ========================================================================== */
+[data-theme=light] body {
+  background:
+    radial-gradient(70% 40% at 50% -5%, rgba(30, 83, 170, .10), transparent 70%),
+    linear-gradient(180deg, #f8fafe, #eef2fa 55%, #f7f9fd);
+}
+
+[data-theme=light] .glass {
+  background: #fff;
+  border: 1px solid rgba(30, 83, 170, .10);
+  box-shadow: 0 1px 2px rgba(15, 35, 80, .05), 0 12px 32px rgba(20, 50, 110, .07);
+}
+
+[data-theme=light] .site-header {
+  background: rgba(255, 255, 255, .92);
+  box-shadow: 0 8px 30px rgba(20, 50, 110, .10);
+}
+
+[data-theme=light] .service-card,
+[data-theme=light] .blog-card,
+[data-theme=light] .feature-item,
+[data-theme=light] .benefit-item {
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(15, 35, 80, .05), 0 14px 34px rgba(20, 50, 110, .08);
+}
+
+[data-theme=light] .service-card:hover,
+[data-theme=light] .blog-card:hover {
+  box-shadow: 0 24px 54px rgba(30, 83, 170, .18);
+}
+
+[data-theme=light] .btn-glow {
+  background: linear-gradient(135deg, #17458f, #2f6fe0);
+  box-shadow: 0 10px 22px rgba(23, 69, 143, .30);
+}
+
+[data-theme=light] .btn-ghost { background: #fff; border-color: rgba(30, 83, 170, .28); color: #17458f; }
+[data-theme=light] .site-footer { background: #0d1d42; color: #cdd7ee; border-top: 0; }
+[data-theme=light] .site-footer a,
+[data-theme=light] .site-footer h5,
+[data-theme=light] .site-footer h6,
+[data-theme=light] .site-footer p { color: #dbe4f8; }
+[data-theme=light] .site-footer a:hover { color: #fff; }
+[data-theme=light] .site-footer .brand span { color: #c9d2e0; }
+[data-theme=light] .site-footer .brand b { color: #7db0ff; }
+[data-theme=light] .site-footer .giant { -webkit-text-stroke: 1px rgba(201, 210, 224, .35); }
+[data-theme=light] .stats-band { background: linear-gradient(135deg, #0f2b63, #1e53aa); color: #fff; }
+[data-theme=light] .stats-band h3,
+[data-theme=light] .stats-band p { color: #fff; }
+[data-theme=light] .panel { background: #fff; box-shadow: 0 20px 44px rgba(20, 50, 110, .18); }
+
+/* ==========================================================================
+   LANGUAGE BUTTON + URDU (RTL) SUPPORT
+   ========================================================================== */
+.lang-btn {
+  border: 1.5px solid var(--glass-b);
+  background: var(--glass);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 7px 16px;
+  font-weight: 700;
+  font-size: .85rem;
+  line-height: 1.4;
+  cursor: pointer;
+  font-family: 'Noto Naskh Arabic', 'Plus Jakarta Sans', sans-serif;
+  transition: background .2s, color .2s, border-color .2s;
+}
+
+.lang-btn:hover { background: var(--brand); color: #fff; border-color: var(--brand); }
+.lang-btn .l-ur { display: none; }
+html[lang=ur] .lang-btn .l-en { display: none; }
+html[lang=ur] .lang-btn .l-ur { display: inline; font-family: 'Plus Jakarta Sans', sans-serif; }
+
+/* fonts: Naskh for headings and interface, Nastaliq for reading text */
+html[lang=ur] body,
+html[lang=ur] .btn,
+html[lang=ur] input,
+html[lang=ur] select,
+html[lang=ur] textarea,
+html[lang=ur] .nav-link {
+  font-family: 'Noto Naskh Arabic', 'Plus Jakarta Sans', serif;
+}
+
+html[lang=ur] h1, html[lang=ur] h2, html[lang=ur] h3,
+html[lang=ur] h4, html[lang=ur] h5, html[lang=ur] h6 {
+  font-family: 'Noto Naskh Arabic', serif;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+html[lang=ur] .hero-title { line-height: 1.45; }
+html[lang=ur] .hero-title .ln { padding-bottom: .25em; white-space: normal; }
+
+html[lang=ur] p,
+html[lang=ur] li,
+html[lang=ur] .lead-text,
+html[lang=ur] .accordion-body,
+html[lang=ur] .blog-card p {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+  line-height: 2.15;
+}
+
+html[lang=ur] .btn, html[lang=ur] .badge, html[lang=ur] .kick,
+html[lang=ur] .nav-link, html[lang=ur] label { line-height: 1.6; }
+
+/* Arabic-script letters must stay joined: no letter spacing, no caps */
+html[lang=ur] *, html[lang=ur] *::before, html[lang=ur] *::after {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+/* numbers, phone, e-mail and brand name always read left-to-right */
+a[href^="tel:"], a[href^="mailto:"], .brand span, .giant, .total-amount, #tot {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+}
+
+html[lang=ur] .brand { direction: ltr; }
+html[lang=ur] .kick::before { margin-right: 0; margin-left: 10px; }
+html[lang=ur] .hero-title .ln span { transform-origin: bottom; }
+html[lang=ur] .form-select { background-position: left .75rem center; padding-left: 2.25rem; padding-right: .75rem; }
+html[lang=ur] .carousel { direction: ltr; }
+html[lang=ur] .badge-cat, html[lang=ur] .pos-cats button { font-family: 'Noto Naskh Arabic', serif; }
+html[lang=ur] .page-link { direction: rtl; }
+html[lang=ur] .blog-thumb .badge-cat { left: auto; right: 14px; }
+html[lang=ur] #backTop { left: 18px; right: auto; }
+
+@media (max-width: 991px) {
+  .lang-btn { padding: 6px 14px; }
+}
+
+/* ==========================================================================
+   FIXES v2 - Urdu (RTL) navbar, footer colours in light + dark, giant brand
+   ========================================================================== */
+
+/* no sideways scroll ever (RTL pages were leaking out on the right) */
+html, body { max-width: 100%; overflow-x: clip; }
+
+/* ---- header: centred with margin auto (works the same in LTR and RTL) ---- */
+.site-header {
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  transform: none;
+  width: min(1180px, calc(100% - 24px));
+  max-width: calc(100vw - 24px);
+}
+.site-header .container-fluid { gap: 8px; }
+.site-header .brand { flex-shrink: 0; white-space: nowrap; }
+.site-header .brand span { white-space: nowrap; }
+.site-header .navbar-nav { flex-wrap: nowrap; }
+.site-header .nav-link { white-space: nowrap; }
+
+/* Bootstrap RTL already flips ms-auto / me-auto; just keep buttons tidy */
+html[lang=ur] .site-header .nav-link { font-size: 1rem; padding: .5rem .8rem; }
+html[lang=ur] .site-header .btn.sm,
+html[lang=ur] .site-header .theme-btn,
+html[lang=ur] .site-header .lang-btn { white-space: nowrap; line-height: 1.7; }
+html[lang=ur] .brand b { margin-left: 0; margin-right: 4px; }
+
+/* tablet / small laptop: tighten so nothing is pushed out of the bar */
+@media (max-width: 1199px) and (min-width: 992px) {
+  .site-header .nav-link { padding: .5rem .55rem; font-size: .88rem; }
+  html[lang=ur] .site-header .nav-link { font-size: .92rem; padding: .45rem .5rem; }
+  .site-header .brand span { font-size: 1rem; }
+  .site-header .theme-btn, .site-header .lang-btn { padding: 6px 11px; }
+}
+
+/* mobile menu: stacked, readable, full width, correct alignment */
+@media (max-width: 991px) {
+  .site-header { padding: 6px 12px; }
+  .site-header .navbar-collapse {
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+  }
+  .site-header .navbar-nav { align-items: stretch !important; }
+  .site-header .nav-link { display: block; padding: .7rem .9rem; }
+  .site-header .navbar-collapse .d-flex {
+    flex-wrap: wrap;
+    padding-top: 6px;
+  }
+  .site-header .navbar-collapse .btn-glow { flex: 1 1 100%; text-align: center; justify-content: center; }
+  .navbar-toggler-icon { background-size: 100%; }
+  [data-theme=light] .navbar-toggler { border-color: rgba(23, 69, 143, .35); }
+}
+@media (max-width: 420px) {
+  .site-header .brand img { width: 32px; height: 32px; }
+  .site-header .brand span { font-size: .88rem; letter-spacing: .02em; }
+}
+
+/* ---- footer text: readable on the navy footer in BOTH themes ---- */
+.site-footer h2 {
+  font-size: .95rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+html[lang=ur] .site-footer h2 { font-size: 1.1rem; }
+
+[data-theme=light] .site-footer h2 { color: #ffffff; }
+[data-theme=light] .site-footer li,
+[data-theme=light] .site-footer li a,
+[data-theme=light] .site-footer p { color: #cfdaf3; }
+[data-theme=light] .site-footer a:hover { color: #ffffff; }
+[data-theme=light] .site-footer .brand span { color: #e7edfb; }
+[data-theme=light] .site-footer .brand b { color: #8ab8ff; }
+[data-theme=light] .site-footer .brand img { filter: none; }
+[data-theme=light] .site-footer hr,
+[data-theme=light] .site-footer .copy-line { border-color: rgba(255, 255, 255, .14); }
+
+[data-theme=dark] .site-footer h2 { color: #f4f7ff; }
+[data-theme=dark] .site-footer li,
+[data-theme=dark] .site-footer li a,
+[data-theme=dark] .site-footer p { color: #c3cfe6; }
+[data-theme=dark] .site-footer a:hover { color: #8ab8ff; }
+[data-theme=dark] .site-footer .brand span { color: #e7edfb; }
+[data-theme=dark] .site-footer .brand b { color: #8ab8ff; }
+
+.site-footer .text-center.small { opacity: .85; }
+[data-theme=light] .site-footer .text-center.small { color: #b7c5e6; }
+
+/* ---- giant TRENOVA CODES: always inside the screen, proper font, nice colour ---- */
+.site-footer .giant {
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.5rem, 7.4vw, 7rem);
+  letter-spacing: .01em;
+  line-height: 1.1;
+  width: 100%;
+  max-width: 100%;
+  margin: 28px 0 0;
+  padding: 0 0 .06em;
+  display: block;
+  overflow: hidden;
+  text-align: center;
+  direction: ltr;
+  opacity: 1;
+  -webkit-text-stroke: 1px rgba(138, 184, 255, .28);
+  transition: background-size 1.8s cubic-bezier(.6, 0, .2, 1);
+}
+/* light theme (navy footer): soft silver -> sky blue, high contrast */
+[data-theme=light] .site-footer .giant {
+  background-image: linear-gradient(90deg, #e9eefb 0%, #9cc2ff 55%, #5f9bff 100%);
+  -webkit-text-stroke: 1px rgba(156, 194, 255, .35);
+}
+/* dark theme: silver -> bright blue glow */
+[data-theme=dark] .site-footer .giant {
+  background-image: linear-gradient(90deg, #dfe7f7 0%, #8ab8ff 55%, #4f8cf0 100%);
+  -webkit-text-stroke: 1px rgba(138, 184, 255, .3);
+}
+@media (max-width: 575px) {
+  .site-footer .giant { font-size: 8.6vw; margin-top: 18px; -webkit-text-stroke: .5px rgba(138, 184, 255, .35); }
+}
+/* if JS observer has not fired yet (or user prefers no motion) still show it */
+@media (prefers-reduced-motion: reduce) {
+  .site-footer .giant { background-size: 100% 100% !important; transition: none; }
+}
+/* urdu: keep latin brand word crisp and never clipped */
+html[lang=ur] .site-footer .giant { font-family: 'Plus Jakarta Sans', Arial, sans-serif !important; font-weight: 800; }
+
+/* footer columns on phones */
+@media (max-width: 575px) {
+  .site-footer { padding: 40px 0 20px; }
+  .site-footer li { overflow-wrap: anywhere; }
+}
+
+/* ==========================================================================
+   FIXES v3 - clients marquee in Urdu (RTL) + same hero float animation on mobile
+   ========================================================================== */
+
+/* marquee must always run LTR: in RTL the track started at the right edge and
+   translateX(-50%) pushed it out of view, so the pills looked stuck on one side */
+.marquee { direction: ltr; }
+.marquee .mq-track { direction: ltr; }
+.marquee .client { direction: ltr; text-align: left; }
+.marquee .client span { text-align: left; }
+.marquee .client b { unicode-bidi: plaintext; }
+.marquee .client small { unicode-bidi: plaintext; text-align: left; }
+html[lang=ur] .marquee .client small { font-family: 'Noto Naskh Arabic', serif; line-height: 1.5; }
+html[lang=ur] .marquee .client { padding: 12px 22px 12px 14px; }
+
+/* mobile: hero panels used a keyframe called "floaty" that does not exist,
+   so they stood still. Use the same "fl" float as desktop. */
+@media (max-width: 991px) {
+  .panel { animation: fl 5s ease-in-out infinite alternate !important; }
+  .panel-erp .panel { animation-delay: -2s !important; }
+  .panel-receipt .panel { animation-delay: -3.5s !important; }
+}

@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TRENOvaCodes | Smart Software Solutions for Modern Businesses</title>
+    <meta name="description"
+        content="TRENOvaCodes builds ERP, POS and custom software for restaurants, shops and schools in Bahawalnagar. Explore our services.">
+    <link rel="icon" href="assets/images/favicon.png" type="image/png">
+    <script>try { var t = localStorage.getItem('tc-theme') || 'light'; document.documentElement.dataset.theme = t; document.documentElement.dataset.bsTheme = t } catch (e) { }</script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <script src="assets/js/i18n.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/premium.css" rel="stylesheet">
+    <link href="assets/css/theme.css" rel="stylesheet">
+    <noscript>
+        <style>
+            .reveal {
+                opacity: 1 !important;
+                transform: none !important
+            }
+
+            .giant {
+                background-size: 100% 100% !important
+            }
+        </style>
+    </noscript>
+</head>
+
+<body>
+    <header class="site-header glass">
+        <nav class="navbar navbar-expand-lg p-0" aria-label="Main navigation">
+            <div class="container-fluid px-0">
+                <a class="brand navbar-brand m-0" href="index.html"><img src="assets/images/logo-icon.png" alt="Trenova Codes logo" width="44" height="44"><span>TRENOVA<b>CODES</b></span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span
+                        class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-2 ms-lg-3 mt-2 mt-lg-0"><button class="lang-btn" id="langToggle" type="button" data-no-i18n aria-label="Switch language / زبان تبدیل کریں"><span class="l-en">اردو</span><span class="l-ur">English</span></button><button class="theme-btn"
+                            id="themeToggle" type="button" aria-label="Switch between light and dark mode"><span
+                                class="moon">&#9790; Dark</span><span class="sun">&#9728; Light</span></button><a
+                            href="contact.html" class="btn btn-glow sm">Get Started</a></div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero-section" id="top">
+            <div class="grid3d"></div>
+            <div class="container position-relative">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <div class="kick mb-3 h-in">Software House &middot; Bahawalnagar</div>
+                        <h1 class="hero-title"><span class="ln"><span>Smart Software</span></span><span
+                                class="ln"><span>Solutions for</span></span><span class="ln"><span class="grad">Modern
+                                    Businesses</span></span></h1>
+                        <p class="rotator fs-5 mt-3 mb-2 h-in">We build <b id="rot">Restaurant POS</b></p>
+                        <p class="mb-4 h-in" style="max-width:520px">TRENOvaCodes creates ERP, POS and custom software
+                            that simplifies operations for restaurants, shops, schools and growing businesses.</p>
+                        <div class="h-in d-flex flex-wrap gap-3"><a href="services.html" class="btn btn-glow">Explore
+                                Services</a><a href="contact.html" class="btn btn-ghost">Contact Us</a></div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="stage" aria-hidden="true">
+                            <div class="scene">
+                                <div class="depth-layer panel-pos">
+                                    <div class="panel glass">
+                                        <div class="panel-head"><span>POS &middot; Live Sale</span><em>LIVE</em></div>
+                                        <div class="line-item"><span>Item A &times; 2</span><span>1,200</span></div>
+                                        <div class="line-item"><span>Item B &times; 1</span><span>850</span></div>
+                                        <div class="line-item"><span>Item C &times; 3</span><span>2,400</span></div>
+                                        <div class="panel-total"><span>Total</span><span class="total-amount"
+                                                id="tot">0</span></div>
+                                    </div>
+                                </div>
+                                <div class="depth-layer panel-erp">
+                                    <div class="panel glass">
+                                        <div class="panel-head"><span>ERP &middot; Sales Overview</span><span
+                                                class="up">&#9650; 24%</span></div>
+                                        <div class="bars"><i style="height:40%"></i><i style="height:65%"></i><i
+                                                style="height:50%"></i><i style="height:85%"></i><i
+                                                style="height:70%"></i><i style="height:100%"></i></div>
+                                    </div>
+                                </div>
+                                <div class="depth-layer panel-receipt">
+                                    <div class="panel glass">
+                                        <div class="panel-head"><span>RECEIPT</span></div>
+                                        <div class="line-item"><span>POS</span><span>#0482</span></div>
+                                        <div class="line-item"><span>Subtotal</span><span>4,450</span></div>
+                                        <div class="line-item"><span><b>Paid</b></span><span><b>4,450</b></span></div>
+                                        <div class="barcode"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="container">
+            <div class="stats-band glass">
+                <div class="row text-center g-3">
+                    <div class="col-6 col-md-3">
+                        <h3 class="grad"><span class="cn" data-n="50">0</span>+</h3>Projects Delivered
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h3 class="grad"><span class="cn" data-n="30">0</span>+</h3>Happy Clients
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h3 class="grad"><span class="cn" data-n="5">0</span>+</h3>Years of Experience
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h3 class="grad"><span class="cn" data-n="24">0</span>/7</h3>Support
+                    </div>
+                </div>
+            </div>
+        </div>
+        <section id="about">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 reveal">
+                        <div class="about-visual"><img src="assets/images/business-erp-dashboard.jpg"
+                                alt="Business ERP dashboard built by TRENOvaCodes" class="glass" loading="lazy">
+                            <div class="float-badge glass">ERP &middot; POS &middot; Mobile</div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 reveal">
+                        <div class="kick mb-2">About Us</div>
+                        <h2 class="sec-title mb-3">We Turn Daily Business Work Into Smart Software</h2>
+                        <p>TRENOvaCodes is a software house in Bahawalnagar that builds ERP, POS and custom business
+                            software. We replace registers, spreadsheets and repeated manual work with reliable digital
+                            systems, so owners spend less time on paperwork and more time growing.</p>
+                        <ul class="check-list">
+                            <li>Systems designed around your workflow</li>
+                            <li>Clean screens your staff can learn quickly</li>
+                            <li>Support and updates after delivery</li>
+                        </ul><a href="about.html" class="btn btn-glow">Learn More About Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="services">
+            <div class="container">
+                <div class="text-center mb-5 reveal">
+                    <div class="kick mb-2">Our Services</div>
+                    <h2 class="sec-title">Software Built Around Your Business</h2>
+                </div>
+                <div class="row justify-content-center g-4">
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <article class="service-card glass">
+                            <div class="chrome"><i></i><i></i><i></i></div>
+                            <div class="shot"><img src="assets/images/restaurant-pos-screen.jpg"
+                                    alt="Restaurant POS screen with menu categories, cart summary and checkout"
+                                    loading="lazy"></div>
+                            <div class="service-body">
+                                <div class="tags"><span>POS · ERP</span></div>
+                                <h3>Restaurant ERP / POS</h3>
+                                <p>Sales, orders, tables, kitchen and inventory managed from one fast restaurant system.
+                                </p><a href="service-details.html?service=restaurant-erp-pos"
+                                    class="btn btn-glow sm">View Service</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <article class="service-card glass">
+                            <div class="chrome"><i></i><i></i><i></i></div>
+                            <div class="shot"><img src="assets/images/retail-pos-dashboard.jpg"
+                                    alt="Retail POS dashboard with sales versus purchases chart and navigation menu"
+                                    loading="lazy"></div>
+                            <div class="service-body">
+                                <div class="tags"><span>POS</span></div>
+                                <h3>Shop / Retail POS</h3>
+                                <p>Products, stock, purchases, sales and invoices for shops, from billing to reports.
+                                </p><a href="service-details.html?service=shop-retail-pos" class="btn btn-glow sm">View
+                                    Service</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <article class="service-card glass">
+                            <div class="chrome"><i></i><i></i><i></i></div>
+                            <div class="shot">
+                                <div class="mock">
+                                    <div class="mk-side"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+                                    <div class="mk-main">
+                                        <div class="mk-top"><b>School ERP</b><span class="mk-btn">+ Admission</span>
+                                        </div>
+                                        <div class="mk-kpis">
+                                            <div><small>Students</small><b>1,240</b></div>
+                                            <div><small>Attendance</small><b>94%</b></div>
+                                            <div><small>Fees Due</small><b>18</b></div>
+                                        </div>
+                                        <div class="mk-list">
+                                            <div class="mk-r"><span>Class 10-A</span><em><u
+                                                        style="width:96%"></u></em><s>96%</s></div>
+                                            <div class="mk-r"><span>Class 9-B</span><em><u
+                                                        style="width:91%"></u></em><s>91%</s></div>
+                                            <div class="mk-r"><span>Class 8-C</span><em><u
+                                                        style="width:88%"></u></em><s>88%</s></div>
+                                            <div class="mk-r"><span>Class 7-A</span><em><u
+                                                        style="width:97%"></u></em><s>97%</s></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-body">
+                                <div class="tags"><span>ERP</span></div>
+                                <h3>School ERP</h3>
+                                <p>Students, teachers, attendance, fees, exams and results in one school management
+                                    system.</p><a href="service-details.html?service=school-erp"
+                                    class="btn btn-glow sm">View Service</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <article class="service-card glass">
+                            <div class="chrome"><i></i><i></i><i></i></div>
+                            <div class="shot"><img src="assets/images/business-erp-dashboard.jpg"
+                                    alt="Business ERP dashboard with sales, purchases and store overview"
+                                    loading="lazy"></div>
+                            <div class="service-body">
+                                <div class="tags"><span>Custom</span></div>
+                                <h3>Custom Business Software</h3>
+                                <p>ERP, CRM, inventory, accounting and automation built around your own process.</p><a
+                                    href="service-details.html?service=custom-business-software"
+                                    class="btn btn-glow sm">View Service</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <article class="service-card glass">
+                            <div class="chrome"><i></i><i></i><i></i></div>
+                            <div class="shot">
+                                <div class="mock mk-phone">
+                                    <div class="ph"><b>Orders</b>
+                                        <div class="ph-card"><small>Today</small><strong>Rs 48,500</strong></div>
+                                        <div class="ph-line"></div>
+                                        <div class="ph-line s"></div>
+                                        <div class="ph-line"></div>
+                                    </div>
+                                    <div class="ph back"><b>Stock</b>
+                                        <div class="ph-line"></div>
+                                        <div class="ph-card"><small>Low items</small><strong>12</strong></div>
+                                        <div class="ph-line s"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-body">
+                                <div class="tags"><span>Mobile</span></div>
+                                <h3>Mobile App Development</h3>
+                                <p>Android and iOS apps for your business, customers and staff, connected through APIs.
+                                </p><a href="service-details.html?service=mobile-app-development"
+                                    class="btn btn-glow sm">View Service</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="demo">
+            <div class="container">
+                <div class="text-center mb-5 reveal">
+                    <div class="kick mb-2">Live Demo</div>
+                    <h2 class="sec-title">Try Our POS Right Here</h2>
+                    <p class="lead-text mx-auto">Tap items, change quantities, apply a discount and pay. This is the
+                        kind of fast, clean billing screen we build for restaurants and shops.</p>
+                </div>
+                <div class="pos-demo glass reveal">
+                    <div class="row g-0">
+                        <div class="col-lg-8 pos-left">
+                            <div class="pos-top">
+                                <div class="pos-cats" id="posCats"></div><input id="posSearch"
+                                    class="form-control form-input pos-search" type="search" placeholder="Search items"
+                                    aria-label="Search items">
+                            </div>
+                            <div class="pos-grid" id="posGrid"></div>
+                        </div>
+                        <div class="col-lg-4 pos-cart">
+                            <div class="pos-cart-head">
+                                <h3 class="h5 mb-0">Current Order <span class="badge" id="posCount">0</span></h3><button
+                                    class="btn btn-sm" id="posClear" type="button">Clear</button>
+                            </div>
+                            <div class="pos-types" id="posTypes" role="group" aria-label="Order type"><button
+                                    type="button" class="on" data-t="Dine-in">Dine-in</button><button type="button"
+                                    data-t="Takeaway">Takeaway</button><button type="button"
+                                    data-t="Delivery">Delivery</button></div>
+                            <div class="pos-lines" id="posLines"></div>
+                            <div class="pos-sum">
+                                <div><span>Subtotal</span><b id="posSub">Rs 0</b></div>
+                                <div><span>Discount</span><select id="posDisc"
+                                        class="form-select form-select-sm form-input" aria-label="Discount">
+                                        <option value="0">None</option>
+                                        <option value="5">5%</option>
+                                        <option value="10">10%</option>
+                                        <option value="15">15%</option>
+                                    </select></div>
+                                <div class="pos-total"><span>Total</span><b id="posTotal">Rs 0</b></div>
+                            </div>
+                            <button class="btn btn-glow w-100" id="posPay" type="button" disabled>Pay Now</button>
+                        </div>
+                    </div>
+                    <div class="pos-stats">
+                        <div><small>Orders today</small><b id="stOrders">0</b></div>
+                        <div><small>Sales today</small><b id="stSales">Rs 0</b></div>
+                        <div><small>Best seller</small><b id="stBest">-</b></div>
+                    </div>
+                </div>
+                <div class="modal fade" id="posReceipt" tabindex="-1" aria-label="Order receipt" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-sm">
+                        <div class="modal-content glass">
+                            <div class="modal-body p-0" id="rcBody"></div>
+                            <div class="modal-footer border-0 justify-content-center"><button class="btn btn-glow sm"
+                                    id="rcPrint" type="button">Print</button><button class="btn btn-ghost sm"
+                                    type="button" data-bs-dismiss="modal">New Order</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="why">
+            <div class="container">
+                <div class="text-center mb-5 reveal">
+                    <div class="kick mb-2">Why Choose Us</div>
+                    <h2 class="sec-title">Reliable Software, Delivered Simply</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <div class="info-card glass">
+                            <div class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="9" />
+                                    <circle cx="12" cy="12" r="5" />
+                                    <circle cx="12" cy="12" r="1.5" />
+                                </svg></div>
+                            <h3 class="h5">Custom Solutions</h3>
+                            <p class="mb-0">Built around your workflow, not a one-size-fits-all package.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <div class="info-card glass">
+                            <div class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="3" y="3" width="8" height="8" rx="2" />
+                                    <rect x="13" y="3" width="8" height="8" rx="2" />
+                                    <rect x="3" y="13" width="8" height="8" rx="2" />
+                                    <rect x="13" y="13" width="8" height="8" rx="2" />
+                                </svg></div>
+                            <h3 class="h5">User Friendly</h3>
+                            <p class="mb-0">Clean screens your staff can learn quickly.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <div class="info-card glass">
+                            <div class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="7" y="2" width="10" height="20" rx="2.5" />
+                                    <path d="M11 18h2" />
+                                </svg></div>
+                            <h3 class="h5">Responsive</h3>
+                            <p class="mb-0">Works smoothly on desktop, tablet and mobile.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <div class="info-card glass">
+                            <div class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M3 17l6-6 4 4 8-8M15 7h6v6" />
+                                </svg></div>
+                            <h3 class="h5">Scalable</h3>
+                            <p class="mb-0">Grows with your branches, users and data.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <div class="info-card glass">
+                            <div class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" />
+                                    <path d="M9 12l2 2 4-4" />
+                                </svg></div>
+                            <h3 class="h5">Reliable</h3>
+                            <p class="mb-0">Tested, stable systems you can depend on every day.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <div class="info-card glass">
+                            <div class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="9" cy="8" r="3.5" />
+                                    <path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5" />
+                                    <path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2 .7 3.2 2.5 3.5 5.2" />
+                                </svg></div>
+                            <h3 class="h5">Support</h3>
+                            <p class="mb-0">Help and updates after your software goes live.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="process">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-5 mb-4 reveal">
+                        <div class="kick mb-2">How We Work</div>
+                        <h2 class="sec-title">From Requirement to Delivery</h2>
+                        <p>A clear four-step process keeps every project on track.</p>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="process-steps">
+                            <div class="ln"></div>
+                            <div class="process-step glass reveal">
+                                <h3>01 Requirement</h3>
+                                <p>We listen and document exactly what your business needs.</p>
+                            </div>
+                            <div class="process-step glass reveal">
+                                <h3>02 Planning</h3>
+                                <p>We design the workflow, screens and timeline.</p>
+                            </div>
+                            <div class="process-step glass reveal">
+                                <h3>03 Development</h3>
+                                <p>We build and test in clear milestones.</p>
+                            </div>
+                            <div class="process-step glass reveal">
+                                <h3>04 Delivery & Support</h3>
+                                <p>We launch, train your team and keep supporting you.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="clients-sec">
+            <div class="container text-center mb-4">
+                <h2 class="sec-title text-center">Businesses That Trust Us</h2>
+                <p class="lead-text mx-auto">Restaurants, shops and schools running on TRENOvaCodes software.</p>
+            </div>
+            <div class="marquee" data-clients aria-label="Our clients"></div>
+        </section>
+        <section class="cta-section">
+            <div class="container">
+                <div class="glass reveal">
+                    <h2 class="sec-title grad">Have a Project in Mind?</h2>
+                    <p class="lead-text mx-auto">Tell us about your business and we will suggest the right solution.</p>
+                    <a href="contact.html" class="btn btn-glow">Contact Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4"><a class="brand mb-3" href="index.html"><img src="assets/images/logo-icon.png" alt="Trenova Codes logo" width="44" height="44"><span>TRENOVA<b>CODES</b></span></a>
+                    <p>TRENOvaCodes builds ERP, POS and custom software that helps businesses simplify operations and
+                        grow.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h2>Quick Links</h2>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h2>Services</h2>
+                    <ul class="list-unstyled">
+                        <li><a href="service-details.html?service=restaurant-erp-pos">Restaurant ERP / POS</a></li>
+                        <li><a href="service-details.html?service=shop-retail-pos">Shop / Retail POS</a></li>
+                        <li><a href="service-details.html?service=school-erp">School ERP</a></li>
+                        <li><a href="service-details.html?service=custom-business-software">Custom Business Software</a>
+                        </li>
+                        <li><a href="service-details.html?service=mobile-app-development">Mobile App Development</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h2>Contact</h2>
+                    <ul class="list-unstyled">
+                        <li>28X Model Town, Bahawalnagar, Punjab, Pakistan</li>
+                        <li><a href="mailto:hello@trenovacodes.com">hello@trenovacodes.com</a></li>
+                        <li><a href="tel:+923336308274">+92 333 6308274</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="giant" aria-hidden="true">TRENOVA CODES</div>
+            <p class="text-center small mt-3 mb-0">&copy; 2026 TRENOvaCodes. All rights reserved.</p>
+        </div>
+    </footer>
+    <button id="backTop" type="button" aria-label="Back to top">&uarr;</button>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="assets/js/pos-demo.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/premium.js"></script>
+</body>
+
+</html>
